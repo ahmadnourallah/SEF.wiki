@@ -17,5 +17,13 @@ This module work to copy fake scame made already and placed in tool file to your
 
 ## 1-2 Mass Mailer Attack
 This module send fake email to any email account such as gmail, yahoo, and hotmail using real gmail account.
-#### Usage for this module:
-1- First the 
+### Usage for this module:
+1- First the tool asked you to enter your realy email account in gmail.
+2- Then the tool asked you to enter your gmail account password.
+3- After that it required the name see in email (e.g Facebook@contact.com).
+4- After you enter previous information the tool asked enter the email you need to send email from him.
+5- After that the tool asked enter the email subject.
+6- IN the end the tool required the email body.
+And email will be send.
+
+## 1-3 Sniffer Network
