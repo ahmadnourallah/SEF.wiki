@@ -4,12 +4,16 @@
 ```
 git clone https://github.com/ahmadnourallah/SEF.git
 ```
-2- Then go to directory tools and give permission to all tools files. 
+
+2- Then go to directory tools and give permission to all tools files.
+
 
 3- After that install the requirements the Requirements is:
 
-1) Metasploit Framework
-2) Sqlbrowser
-3) Ettercap
+[1) Metasploit Framework](https://github.com/rapid7/metasploit-framework)
+
+[2) Sqlbrowser](https://github.com/sqlitebrowser/sqlitebrowser)
+
+[3) Ettercap](https://github.com/Ettercap/ettercap)
 
 4- After install the requirements execute the tools and enjoy.
