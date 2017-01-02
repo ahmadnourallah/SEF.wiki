@@ -27,3 +27,10 @@ This module send fake email to any email account such as gmail, yahoo, and hotma
 And email will be send.
 
 ## 1-3 Sniffer Network
+This module sniff packets on your network and make mitm attack use mitmf python script.
+### Usage for this module:
+1- First you see three sections select any mimt attack need (all section have same options).<br>
+2- After select the section will emerge the window tell you enter your gateway, interface and ip target.<br>
+3- After you enter previous information will start your attack.<br>
+# Aoutmatic Exploit Attack
+This section have two modules.
