@@ -1,3 +1,21 @@
 The tool create to be easy to use from any body use it.
 
-The main menu divided to four sections we start explain in the order from firs section.
+The main menu divided to four sections we start explain in the order from first section.
+
+# Social Engineering Attack
+This section have three modules.
+
+## 1-1 Fake Download Scame:
+This module work to copy fake scame made already and placed in tool file to your local host server and redirection all devices in your network to your local host.
+### Usage for this module:
+1- First Select scame you need by those number (in verison 1.0 there is one scame only).
+2- Then enter your local host server path (e.g /var/www in apache server).
+3- After will emerge windows asked you the yourLHOST and your local host server again and your cpu type.
+4- After tools end make the payload and setting up server the tools tell you to go to ettercap config file and type your ip in file and then press any key.
+5- After you config ettercap tools the tools asked you again to type your LHOST and cpu tybe and the terminal type you use it (e.g gnome, kde, lxde, xfce).
+6- After you enter previous information you will see new three window to start listner when the vitcim download the paylod from scame and install it you will get your meterpreter.
+
+## 1-2 Mass Mailer Attack
+This module send fake email to any email account such as gmail, yahoo, and hotmail using real gmail account.
+#### Usage for this module:
+1- First the 
