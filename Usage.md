@@ -2,7 +2,7 @@ The tool create to be easy to use from any body use it.
 
 The main menu divided to four sections we start explain in the order from first section.
 
-# Social Engineering Attack
+# 1- Social Engineering Attack
 This section have three modules.
 
 ## 1-1 Fake Download Scame:
@@ -32,5 +32,17 @@ This module sniff packets on your network and make mitm attack use mitmf python 
 1- First you see three sections select any mimt attack need (all section have same options).<br>
 2- After select the section will emerge the window tell you enter your gateway, interface and ip target.<br>
 3- After you enter previous information will start your attack.<br>
-# Aoutmatic Exploit Attack
+# 2- Aoutmatic Exploit Attack
 This section have two modules.
+## 2-1 Payload Creator And Listener
+This module use metasploit to make payload and start listner.
+### Usage for this module:
+1- First the tool asked you enter your LHOST and LPORT.<br>
+2- Then you will see nine type from payload select any payload you need by tybe number of the paylaod.<br>
+3- After that wait will make your payload and placed it on your Desktop.<br>
+4- After make your payload you will see emerge windows to start listner.
+## 2-2 Windows Browser Exploits
+This module use real exploits in metasploit to exploit windows browser. The section have two sections.
+### Usage for this module
+##### Note: All sections in this module have same options.<br><br>
+1-
