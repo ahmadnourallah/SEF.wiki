@@ -44,5 +44,22 @@ This module use metasploit to make payload and start listner.
 ## 2-2 Windows Browser Exploits
 This module use real exploits in metasploit to exploit windows browser. The section have two sections.
 ### Usage for this module
-##### Note: All sections in this module have same options.<br><br>
-1-
+##### Note: All sections in this module have same options.
+1- First the tool asked you enter your IP to start service on it.
+2- Then the asked you too to enter your port to start service on it.
+3- After that the tool asked you your IP to setup the payload.
+4- After you enter previous information the tool asked you your port to setup the payload.
+5- Also the tool asked the payload type (e.g windows/meterpreter/reverse_tcp)
+6- After that the tools asked you the URIPATH (e.g / or /hacker)
+7- IN the end you will see window emerge and start listner when the viticm visit the url you will get meterpreter.
+# 3- Bluetooth Toolkit
+This section have three modules.
+## 3-1 Scan Available Device
+This module show you the bluetooth device near you use specific interface.
+### Usage for this module
+The tool only asked you enter your interface.
+## 3-2 Bluetooth Service Scanner
+This module show you the service in specific bluetooth 
+### Usage for this module
+
+
