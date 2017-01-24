@@ -16,4 +16,6 @@ git clone https://github.com/ahmadnourallah/SEF.git
 
 [3) Ettercap](https://github.com/Ettercap/ettercap)
 
-4- After install the requirements execute the tools and enjoy.
+4- After install the requirements execute the install file and wait to finish.
+
+5- Finally, type in the terminal seframework to run the tools
